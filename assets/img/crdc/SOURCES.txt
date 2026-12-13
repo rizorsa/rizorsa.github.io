@@ -1,0 +1,5 @@
+CRDC MATERIALS IMAGERY: record of source and licence
+Use: permitted under the RESIN8 licence (per Stefano, Dec 2026). Do not alter the RESIN8 or CRDC logos.
+
+crdc-malta-logo.png                resin8.html, licence section. CRDC Malta division logo from Stefano's screenshot
+                                   (2026-08-19). Replace with the original logo file before launch.
